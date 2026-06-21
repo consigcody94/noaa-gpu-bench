@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "noaa-gpu-bench"
+version = "0.1.0"
+description = "Reproducible, citable benchmark database of GPU-accelerated NOAA/Earth-system physics kernels, re-verified on RTX 5070 (Blackwell, sm_120)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [{ name = "Cody Churchwell" }]
+keywords = ["gpu", "cuda", "benchmark", "noaa", "weather", "ocean", "wave", "hpc", "earth-system", "reproducibility"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Source = "https://github.com/consigcody94/noaa-gpu-bench"
+
+# The v0.1 entry point is `python scripts/scorecard.py` (stdlib only, zero install).
+# A pip-installable console script with bundled result data is a v0.2 roadmap item.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

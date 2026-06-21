@@ -1,0 +1,17 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 12GB",
+  "architecture": "Blackwell",
+  "compute_capability": "12.0 (sm_120)",
+  "driver": "610.47",
+  "cuda_toolkit": "13.3",
+  "host_compiler": "MSVC 14.44.35207 (VS 2022 Build Tools)",
+  "cpu_baseline": "AMD Ryzen 7 5700G",
+  "os": "Windows 11 Pro 10.0.26200",
+  "build_flags": "nvcc -O3 -arch=sm_120",
+  "run_date": "2026-06-10",
+  "notes": [
+    "All 22 buildable binaries compiled for sm_120 with zero source changes.",
+    "Speedup-vs-CPU is NOT apples-to-apples with the original RTX 3060 table (different CPU host, and several CPU timings sit at the 1 ms timer-resolution floor). GPU-side timings, bandwidth, and ALL error statistics ARE directly comparable.",
+    "Original published numbers were presumably Linux/GCC; no source changes were needed for Windows/MSVC + sm_120, which is itself a portability data point."
+  ]
+}

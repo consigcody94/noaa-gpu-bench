@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "noaa-gpu-bench: a reproducible benchmark database of GPU-accelerated NOAA/Earth-system physics kernels"
+message: "If you use these benchmarks or the verified results, please cite this repository."
+type: dataset
+authors:
+  - family-names: Churchwell
+    given-names: Cody
+repository-code: "https://github.com/consigcody94/noaa-gpu-bench"
+abstract: >-
+  A consolidated, structured database of GPU-accelerated kernels drawn from NOAA and
+  Earth-system models (radiation, waves, sea ice, ocean, hydrology, land surface, data
+  assimilation), each re-verified on an NVIDIA RTX 5070 (Blackwell, sm_120, CUDA 13.3)
+  with reported speedups, maximum relative error, pass/fail status, and validation against
+  named real public datasets (DMI Arctic, MOSAiC, Argo, COARE/ATOMIC, IGRA2, NWM).
+keywords:
+  - GPU
+  - CUDA
+  - benchmark
+  - NOAA
+  - earth-system-modeling
+  - reproducibility
+license: MIT
+date-released: "2026-06-21"
+version: "0.1.0"
